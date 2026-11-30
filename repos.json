@@ -460,7 +460,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 682872,
+"size": 685120,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -468,7 +468,7 @@
 "release_tag": "v9.1",
 "release_date": "2026-11-12",
 "created": "2026-10-28",
-"pushed": "2026-11-13",
+"pushed": "2026-11-29",
 "tracked": true,
 "first_seen": "2026-11-04",
 "social": "https://opengraph.githubassets.com/ee3ce9cabec5a63f810eec80b0441e79d8bc9c9f48b7612c1d346678a77677cf/sigco3111/assets-3d-lowpoly",
@@ -489,15 +489,15 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 643531,
+"size": 654346,
 "open_issues": 0,
 "license": "",
 "archived": false,
 "default_branch": "main",
-"release_tag": "pack-goodbye-i-hope-we-meet-again",
-"release_date": "2026-11-28",
+"release_tag": "pack-shadow-3",
+"release_date": "2026-11-29",
 "created": "2026-10-28",
-"pushed": "2026-11-28",
+"pushed": "2026-11-29",
 "tracked": true,
 "first_seen": "2026-11-04",
 "social": "https://opengraph.githubassets.com/67380d529a8cff9982ce23ebc79a6c1b61741a6b7f027c2d5e0614a9a6f9624e/sigco3111/assets-audio",
@@ -518,7 +518,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 96838,
+"size": 96928,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -526,7 +526,7 @@
 "release_tag": "long-wind-fonts",
 "release_date": "2026-11-24",
 "created": "2026-10-28",
-"pushed": "2026-11-27",
+"pushed": "2026-11-29",
 "tracked": true,
 "first_seen": "2026-11-04",
 "social": "https://opengraph.githubassets.com/f4b568ae93d9533f0bdbf00e175ad5e4b74384a6f0f462f280219a0338ce8112/sigco3111/assets-ui-icons",
@@ -576,7 +576,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 29168,
+"size": 44724,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -584,7 +584,7 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-10-28",
-"pushed": "2026-11-28",
+"pushed": "2026-11-29",
 "tracked": true,
 "first_seen": "2026-11-04",
 "social": "https://opengraph.githubassets.com/3536951da9cbd4a1a8a7816cddf29b9b7e49ad88ded85be6942809d6e946401c/sigco3111/game-asset-catalog",
@@ -5186,7 +5186,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 756,
+"size": 218,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -5194,7 +5194,7 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-10-16",
-"pushed": "2026-11-28",
+"pushed": "2026-11-29",
 "tracked": true,
 "first_seen": "2026-11-04",
 "social": "https://opengraph.githubassets.com/4084f17c7aa1e140bdcc1273d21862e130673fb6adfa08e518339840a696cd02/sigco3111/instinct-usage-dashboard",
@@ -7496,7 +7496,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 21376,
+"size": 21381,
 "open_issues": 0,
 "license": "MIT",
 "archived": false,
@@ -13160,7 +13160,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 6450,
+"size": 6460,
 "open_issues": 1,
 "license": "",
 "archived": false,
@@ -13168,7 +13168,7 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-06-18",
-"pushed": "2026-11-28",
+"pushed": "2026-11-29",
 "tracked": true,
 "first_seen": "2026-06-23",
 "social": "https://opengraph.githubassets.com/4e152b350c578f3207b4971e82fe3df6ab01e357172b01168681c1b8e5a76a95/sigco3111/sigco3111",
@@ -14137,15 +14137,15 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 680298,
+"size": 680876,
 "open_issues": 0,
 "license": "",
 "archived": false,
 "default_branch": "main",
-"release_tag": "pack-timberfall-env-textures",
-"release_date": "2026-11-27",
+"release_tag": "pack-blue-hour-1920s-characters",
+"release_date": "2026-11-29",
 "created": "2026-11-13",
-"pushed": "2026-11-28",
+"pushed": "2026-11-29",
 "tracked": false,
 "first_seen": "",
 "social": "https://opengraph.githubassets.com/00ccab6a1bc71049d544efc0526706b7f1d7e74a7ad414f216e6e07193bc3804/sigco3111/assets-3d-lowpoly-2",
@@ -14166,7 +14166,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 11918,
+"size": 12852,
 "open_issues": 0,
 "license": "CC-BY-4.0",
 "archived": false,
@@ -14174,7 +14174,7 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-11-20",
-"pushed": "2026-11-28",
+"pushed": "2026-11-29",
 "tracked": false,
 "first_seen": "",
 "social": "https://opengraph.githubassets.com/cf832e11d0dbd80b4ba491d2fc7beb69a34b9ea9adc23f65d6e8b508dc1ef948/sigco3111/assets-3d-polyfork",
@@ -14212,6 +14212,35 @@
 "rank": 481
 },
 {
+"repo": "blaze-bound",
+"desc": "블레이즈 바운드 - 1:1부터 대난투까지 즐기는 픽셀 대전 액션 (Blaze Bound)",
+"lang": "Other",
+"topics": [],
+"url": "https://github.com/sigco3111/blaze-bound",
+"home": "https://sigco3111.github.io/blaze-bound/",
+"stars": 0,
+"forks": 0,
+"fork": false,
+"views": 0,
+"visitors": 0,
+"clones": 0,
+"size": 2014,
+"open_issues": 0,
+"license": "",
+"archived": false,
+"default_branch": "main",
+"release_tag": "",
+"release_date": "",
+"created": "2026-11-29",
+"pushed": "2026-11-30",
+"tracked": false,
+"first_seen": "",
+"social": "https://opengraph.githubassets.com/d07dfc76c08996994ece61100a62427d67c821c76c38cb5eaa769a3c1f9fb060/sigco3111/blaze-bound",
+"social_custom": false,
+"score": 0.0,
+"rank": 482
+},
+{
 "repo": "cinderwatch",
 "desc": "",
 "lang": "HTML",
@@ -14242,7 +14271,7 @@
 "source": "kevintngo/cinderwatch",
 "url": "https://github.com/kevintngo/cinderwatch"
 },
-"rank": 482
+"rank": 483
 },
 {
 "repo": "cold-embers-ko",
@@ -14271,7 +14300,7 @@
 "social": "https://opengraph.githubassets.com/592d3963b134ac9f40427b6beff2ea42371bd8b1542857ae3c646701d30e8366/sigco3111/cold-embers-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 483
+"rank": 484
 },
 {
 "repo": "corebreaker2-dungeon",
@@ -14300,7 +14329,7 @@
 "social": "https://opengraph.githubassets.com/f4669e18c538b635f499bcedafafe35cc79422f58504a8a299217572ac1acedf/sigco3111/corebreaker2-dungeon",
 "social_custom": false,
 "score": 0.0,
-"rank": 484
+"rank": 485
 },
 {
 "repo": "dangpu-ko",
@@ -14329,7 +14358,7 @@
 "social": "https://opengraph.githubassets.com/fc359f4b2fbb2ac1ca9f3b3534062ea49d1126a995fb3df3391e59d1476f0a9f/sigco3111/dangpu-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 485
+"rank": 486
 },
 {
 "repo": "dead-precinct-ko",
@@ -14358,7 +14387,36 @@
 "social": "https://opengraph.githubassets.com/83dd3c3069188cf1e8cc97ff6c6573a84fd3ea09af145717c0f61e99b570bebf/sigco3111/dead-precinct-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 486
+"rank": 487
+},
+{
+"repo": "friendlies-ko",
+"desc": "Friendlies 한글화 포크 (원작: blendi/friendlies, patch.gg)",
+"lang": "JavaScript",
+"topics": [],
+"url": "https://github.com/sigco3111/friendlies-ko",
+"home": "",
+"stars": 0,
+"forks": 0,
+"fork": false,
+"views": 0,
+"visitors": 0,
+"clones": 0,
+"size": 0,
+"open_issues": 0,
+"license": "MIT",
+"archived": false,
+"default_branch": "main",
+"release_tag": "",
+"release_date": "",
+"created": "2026-11-29",
+"pushed": "2026-11-29",
+"tracked": false,
+"first_seen": "",
+"social": "https://opengraph.githubassets.com/f09bc3e8b73b9b4a8d73cef021f48b746c83891546ee44d516df47c530feca75/sigco3111/friendlies-ko",
+"social_custom": false,
+"score": 0.0,
+"rank": 488
 },
 {
 "repo": "harrowfield-ko",
@@ -14387,7 +14445,7 @@
 "social": "https://opengraph.githubassets.com/782eca7c52ff40e1867bafbfa7f28b668a2fd17dde015a2215d6466e45145011/sigco3111/harrowfield-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 487
+"rank": 489
 },
 {
 "repo": "italyciv-ko",
@@ -14416,7 +14474,7 @@
 "social": "https://opengraph.githubassets.com/fadd56111b3ad220c7bda582278aa0fcbe199acd847a8aa74495a454aba60604/sigco3111/italyciv-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 488
+"rank": 490
 },
 {
 "repo": "lighthouse-cup-ko",
@@ -14445,7 +14503,7 @@
 "social": "https://opengraph.githubassets.com/cd70455e4fc835e3672476d3fe102df0f8f10c750013ffe03c04f83198110338/sigco3111/lighthouse-cup-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 489
+"rank": 491
 },
 {
 "repo": "renying-ko",
@@ -14474,11 +14532,11 @@
 "social": "https://opengraph.githubassets.com/ca543cd4c88dcf2d6eee6f3f3f972e2f920e95ae77e4cd7791c235dfb97cd01c/sigco3111/renying-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 490
+"rank": 492
 },
 {
 "repo": "riftbound-expedition",
-"desc": "균열 원정대 (Riftbound Expedition): 시대가 다른 21인의 영웅으로 등불을 지키는 3D 웹 자동전투 액션",
+"desc": "🟢 [원작] (3D) 시대가 다른 21인의 영웅으로 등불을 지키는 3D 웹 자동전투 액션",
 "lang": "JavaScript",
 "topics": [],
 "url": "https://github.com/sigco3111/riftbound-expedition",
@@ -14489,7 +14547,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 43449,
+"size": 44417,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -14497,17 +14555,17 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-11-27",
-"pushed": "2026-11-28",
+"pushed": "2026-11-29",
 "tracked": false,
 "first_seen": "",
-"social": "https://opengraph.githubassets.com/4eb90206d6abbca1f9c13f1b20601e86a159655dd5d25dcefe018e409cedc3fa/sigco3111/riftbound-expedition",
+"social": "https://opengraph.githubassets.com/c3a974939b376b01841b1adcf0eb18ee90fe91ff26dfb4c18adb3bd6f1439476/sigco3111/riftbound-expedition",
 "social_custom": false,
 "score": 0.0,
-"rank": 491
+"rank": 493
 },
 {
 "repo": "swallow-the-world",
-"desc": "삼켜라, 세상 끝까지: 낮은 회오리로 물체를 삼키고 커지는 쿼터뷰 게임 (WebGL2, three.js)",
+"desc": "🟢 [원작] (3D) 낮은 회오리로 물체를 삼키고 성장하는 3D 쿼터뷰 웹게임. 한국어/영어, 12장 이야기, 랜덤맵 회차와 이월 보너스, 모드별 통계.",
 "lang": "JavaScript",
 "topics": [],
 "url": "https://github.com/sigco3111/swallow-the-world",
@@ -14518,21 +14576,21 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 18898,
+"size": 26511,
 "open_issues": 0,
-"license": "",
+"license": "MIT",
 "archived": false,
 "default_branch": "main",
 "release_tag": "",
 "release_date": "",
 "created": "2026-11-27",
-"pushed": "2026-11-28",
+"pushed": "2026-11-29",
 "tracked": false,
 "first_seen": "",
-"social": "https://opengraph.githubassets.com/c93e4ac8d6843294fe66c6752b5e64cd54baaca08f586fe7006ec8370caded06/sigco3111/swallow-the-world",
+"social": "https://opengraph.githubassets.com/c0da9000fe1477b052539f7fbbfa94ff070105b9e8bb750d3fccf818ad817c5f/sigco3111/swallow-the-world",
 "social_custom": false,
 "score": 0.0,
-"rank": 492
+"rank": 494
 },
 {
 "repo": "thanes-quest-ko",
@@ -14561,7 +14619,7 @@
 "social": "https://opengraph.githubassets.com/ebca0ef51fa746e51a6f1493f1ca30b14c06325782e57f1630509b3a6ae4d121/sigco3111/thanes-quest-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 493
+"rank": 495
 },
 {
 "repo": "timberfall-ko",
@@ -14590,6 +14648,6 @@
 "social": "https://opengraph.githubassets.com/810661d25f35749789f6d36f76883d0c6bb64512281f67aadf668a90407a3d5f/sigco3111/timberfall-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 494
+"rank": 496
 }
 ]
