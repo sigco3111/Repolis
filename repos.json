@@ -431,15 +431,15 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 633431,
+"size": 646635,
 "open_issues": 0,
 "license": "",
 "archived": false,
 "default_branch": "main",
-"release_tag": "long-wind-ph-textures",
-"release_date": "2026-11-24",
+"release_tag": "ninja-adventure-asset-pack-v1",
+"release_date": "2026-12-04",
 "created": "2026-10-28",
-"pushed": "2026-11-30",
+"pushed": "2026-12-04",
 "tracked": true,
 "first_seen": "2026-11-04",
 "social": "https://opengraph.githubassets.com/d27e97fe68244701b47c653b4a2034f1e7c5620b2b063eb6af4a68641f9e7631/sigco3111/assets-2d-pixel",
@@ -576,7 +576,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 30166,
+"size": 38553,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -584,7 +584,7 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-10-28",
-"pushed": "2026-12-03",
+"pushed": "2026-12-04",
 "tracked": true,
 "first_seen": "2026-11-04",
 "social": "https://opengraph.githubassets.com/3536951da9cbd4a1a8a7816cddf29b9b7e49ad88ded85be6942809d6e946401c/sigco3111/game-asset-catalog",
@@ -5186,7 +5186,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 502,
+"size": 693,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -5194,7 +5194,7 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-10-16",
-"pushed": "2026-12-03",
+"pushed": "2026-12-04",
 "tracked": true,
 "first_seen": "2026-11-04",
 "social": "https://opengraph.githubassets.com/4084f17c7aa1e140bdcc1273d21862e130673fb6adfa08e518339840a696cd02/sigco3111/instinct-usage-dashboard",
@@ -7496,7 +7496,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 21731,
+"size": 21883,
 "open_issues": 0,
 "license": "MIT",
 "archived": false,
@@ -7504,7 +7504,7 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-06-23",
-"pushed": "2026-12-02",
+"pushed": "2026-12-03",
 "tracked": true,
 "first_seen": "2026-06-23",
 "social": "https://opengraph.githubassets.com/fcbda3dbfc3ed0fef27023a504047929fd6226b6dc6eac0b41d2c301955b2c1d/sigco3111/Repolis",
@@ -13156,6 +13156,35 @@
 "rank": 445
 },
 {
+"repo": "pixmerc",
+"desc": "🟢 [원작] (2D) 코드로만 그리는 도트 용병 생성기 + 타일/맵 생성기 + 게임 개발 도구 모음. 32x32 전신·24x24 초상 7표정·직업 13종·애니 37종, 16x16 타일 7종x테마 5종 필드/던전 맵, 효과음·BGM·한글 도트 폰트·조명/파티클까지 의존성 없는 JS (MIT, 갈무리9 글리프 데이터 SIL OFL)",
+"lang": "JavaScript",
+"topics": [],
+"url": "https://github.com/sigco3111/pixmerc",
+"home": "https://sigco3111.github.io/pixmerc/",
+"stars": 0,
+"forks": 1,
+"fork": false,
+"views": 0,
+"visitors": 0,
+"clones": 0,
+"size": 750,
+"open_issues": 0,
+"license": "MIT",
+"archived": false,
+"default_branch": "main",
+"release_tag": "",
+"release_date": "",
+"created": "2026-12-04",
+"pushed": "2026-12-04",
+"tracked": false,
+"first_seen": "",
+"social": "https://opengraph.githubassets.com/68750e6b502c783cb9579f883a30871010745a7e79822834c35e89ffcbf7026e/sigco3111/pixmerc",
+"social_custom": false,
+"score": 0.416,
+"rank": 446
+},
+{
 "repo": "pleasuregate-shmup",
 "desc": "🟢 [원작] (2D게임) (액션) · PleasureGate 횡스크롤 슈팅 게임",
 "lang": "C++",
@@ -13182,7 +13211,7 @@
 "social": "https://opengraph.githubassets.com/5d12cea836c7a7d70e0cf2a8cf85844c42601bf8878d306c70606560439caf04/sigco3111/pleasuregate-shmup",
 "social_custom": false,
 "score": 0.416,
-"rank": 446
+"rank": 447
 },
 {
 "repo": "private-archive-thumbnails",
@@ -13211,7 +13240,7 @@
 "social": "https://opengraph.githubassets.com/f218d353d55f6e3c3a49fc7aca2cb0e20e55b709a5ec3fcd812c12f9f1fccf9f/sigco3111/private-archive-thumbnails",
 "social_custom": false,
 "score": 0.416,
-"rank": 447
+"rank": 448
 },
 {
 "repo": "procedural-animals-ko",
@@ -13240,7 +13269,7 @@
 "social": "https://opengraph.githubassets.com/b9dd30b8c0c83d6799ef5d9893555fea1dc426705315fdbf6337571ac43696c8/sigco3111/procedural-animals-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 448
+"rank": 449
 },
 {
 "repo": "procedural-city",
@@ -13269,7 +13298,7 @@
 "social": "https://opengraph.githubassets.com/600d0c969807a4fba3a5f14b1e99419ef4156f3c838efaf7a6492e396452fcc1/sigco3111/procedural-city",
 "social_custom": false,
 "score": 0.416,
-"rank": 449
+"rank": 450
 },
 {
 "repo": "protein-universe",
@@ -13298,7 +13327,7 @@
 "social": "https://opengraph.githubassets.com/7bc00fcf96ffe43cba68cca7936fb082d4c581af0d7826754fc5f23050c11304/sigco3111/protein-universe",
 "social_custom": false,
 "score": 0.416,
-"rank": 450
+"rank": 451
 },
 {
 "repo": "qingyun-sword-flight-ko",
@@ -13327,7 +13356,7 @@
 "social": "https://opengraph.githubassets.com/bffbb6d805bb8d2f89041d7d73b56e31cd7bd2f40727875f0b6ee02dbe5df2ff/sigco3111/qingyun-sword-flight-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 451
+"rank": 452
 },
 {
 "repo": "ray-cast-shadows",
@@ -13356,7 +13385,7 @@
 "social": "https://opengraph.githubassets.com/9203457059054fba41ab779842e5a7bce2de8f2b3b27631d79abf525ed52fced/sigco3111/ray-cast-shadows",
 "social_custom": false,
 "score": 0.416,
-"rank": 452
+"rank": 453
 },
 {
 "repo": "raycasting-doom",
@@ -13385,7 +13414,7 @@
 "social": "https://opengraph.githubassets.com/9203457059054fba41ab779842e5a7bce2de8f2b3b27631d79abf525ed52fced/sigco3111/raycasting-doom",
 "social_custom": false,
 "score": 0.416,
-"rank": 453
+"rank": 454
 },
 {
 "repo": "realistic-car-ko",
@@ -13414,7 +13443,7 @@
 "social": "https://opengraph.githubassets.com/cb50bd051c708edb8944b08129196b3fd2aa410edfab324e2db134e2d9e19b3a/sigco3111/realistic-car-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 454
+"rank": 455
 },
 {
 "repo": "renying-ko",
@@ -13443,7 +13472,7 @@
 "social": "https://opengraph.githubassets.com/ca543cd4c88dcf2d6eee6f3f3f972e2f920e95ae77e4cd7791c235dfb97cd01c/sigco3111/renying-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 455
+"rank": 456
 },
 {
 "repo": "repo-dna-analyzer",
@@ -13472,7 +13501,7 @@
 "social": "https://opengraph.githubassets.com/fd5c399ec80d34ae347a6a2a4e42f14a8d542dbbd9599c3117b0c9baa0dce4db/sigco3111/repo-dna-analyzer",
 "social_custom": false,
 "score": 0.416,
-"rank": 456
+"rank": 457
 },
 {
 "repo": "retro-synthwave-shooter",
@@ -13501,7 +13530,7 @@
 "social": "https://opengraph.githubassets.com/442e8923752999e1a54e4ed3f00fb4f13f0919d496ddb94481523be2419ecf71/sigco3111/retro-synthwave-shooter",
 "social_custom": false,
 "score": 0.416,
-"rank": 457
+"rank": 458
 },
 {
 "repo": "riftbound-expedition",
@@ -13530,7 +13559,7 @@
 "social": "https://opengraph.githubassets.com/c3a974939b376b01841b1adcf0eb18ee90fe91ff26dfb4c18adb3bd6f1439476/sigco3111/riftbound-expedition",
 "social_custom": false,
 "score": 0.416,
-"rank": 458
+"rank": 459
 },
 {
 "repo": "rookie-fc",
@@ -13559,7 +13588,7 @@
 "social": "https://opengraph.githubassets.com/6301d20685b7d410f9e285a8e520cc7cf8cb31a9a95c0760ff6b9cabc4988ceb/sigco3111/rookie-fc",
 "social_custom": false,
 "score": 0.416,
-"rank": 459
+"rank": 460
 },
 {
 "repo": "rookie-nine",
@@ -13588,7 +13617,7 @@
 "social": "https://opengraph.githubassets.com/c60be3389be900c8bbf381ce089798bb0acb98cf9623fbb13e0f622c3a57dcac/sigco3111/rookie-nine",
 "social_custom": false,
 "score": 0.416,
-"rank": 460
+"rank": 461
 },
 {
 "repo": "saltline-ko",
@@ -13617,7 +13646,7 @@
 "social": "https://opengraph.githubassets.com/a10d92886812b42beb27ad871d8cea355899e3778f666010ab9a7ddc352ec34f/sigco3111/saltline-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 461
+"rank": 462
 },
 {
 "repo": "santa-game-ko",
@@ -13650,7 +13679,7 @@
 "source": "thestringtheories/Santa-Game",
 "url": "https://github.com/thestringtheories/Santa-Game"
 },
-"rank": 462
+"rank": 463
 },
 {
 "repo": "shanhe-ko",
@@ -13683,7 +13712,7 @@
 "source": "nervouna/shanhe",
 "url": "https://github.com/nervouna/shanhe"
 },
-"rank": 463
+"rank": 464
 },
 {
 "repo": "shape-legion",
@@ -13712,7 +13741,7 @@
 "social": "https://opengraph.githubassets.com/cc311d2f6397a7e960097fe52b6634a289b5efd8ddf9f6a9dbbd41391ff4fed7/sigco3111/shape-legion",
 "social_custom": false,
 "score": 0.416,
-"rank": 464
+"rank": 465
 },
 {
 "repo": "showcase",
@@ -13727,7 +13756,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 7649,
+"size": 7908,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -13735,13 +13764,13 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-11-12",
-"pushed": "2026-12-03",
+"pushed": "2026-12-04",
 "tracked": false,
 "first_seen": "",
 "social": "https://opengraph.githubassets.com/19cd60886dc13e28140b3fdaf477b898d3e00bdc38b9605628d802e419c41a54/sigco3111/showcase",
 "social_custom": false,
 "score": 0.416,
-"rank": 465
+"rank": 466
 },
 {
 "repo": "sigco3111",
@@ -13756,7 +13785,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 6472,
+"size": 6482,
 "open_issues": 1,
 "license": "",
 "archived": false,
@@ -13764,13 +13793,13 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-06-18",
-"pushed": "2026-12-02",
+"pushed": "2026-12-04",
 "tracked": true,
 "first_seen": "2026-06-23",
 "social": "https://opengraph.githubassets.com/4e152b350c578f3207b4971e82fe3df6ab01e357172b01168681c1b8e5a76a95/sigco3111/sigco3111",
 "social_custom": false,
 "score": 0.416,
-"rank": 466
+"rank": 467
 },
 {
 "repo": "slice-anything-ko",
@@ -13799,7 +13828,7 @@
 "social": "https://opengraph.githubassets.com/9355c3fe67885a4ee1954fa900c25ba935f9032868796fd14b017066ba499efd/sigco3111/slice-anything-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 467
+"rank": 468
 },
 {
 "repo": "sprite-map-viewer",
@@ -13828,7 +13857,7 @@
 "social": "https://opengraph.githubassets.com/1aa1802c18045d015396231660469d826b22d5bcf8b0c356ac53e05101ee13ea/sigco3111/sprite-map-viewer",
 "social_custom": false,
 "score": 0.416,
-"rank": 468
+"rank": 469
 },
 {
 "repo": "spriteatelier",
@@ -13857,7 +13886,7 @@
 "social": "https://opengraph.githubassets.com/709341f8fc5ef8e1e48c7fd5bf68404b29b728d709dc121eb8e3efec94e45e5b/sigco3111/spriteatelier",
 "social_custom": false,
 "score": 0.416,
-"rank": 469
+"rank": 470
 },
 {
 "repo": "stylised-sky-ko",
@@ -13886,7 +13915,7 @@
 "social": "https://opengraph.githubassets.com/abd788ad760a3e76314376ab591bc892ba50df7b2a44b61abee030e200569c35/sigco3111/stylised-sky-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 470
+"rank": 471
 },
 {
 "repo": "summer-cycle",
@@ -13919,7 +13948,7 @@
 "source": "StarKnightt/summer-cycle",
 "url": "https://github.com/StarKnightt/summer-cycle"
 },
-"rank": 471
+"rank": 472
 },
 {
 "repo": "summon-knights",
@@ -13948,7 +13977,7 @@
 "social": "https://opengraph.githubassets.com/fea29a09482923671d5ac8e39373754658eff7c1c29f8aab7e1e2218f964ff98/sigco3111/summon-knights",
 "social_custom": false,
 "score": 0.416,
-"rank": 472
+"rank": 473
 },
 {
 "repo": "sunslide-ko",
@@ -13981,7 +14010,7 @@
 "source": "carlok/sunslide",
 "url": "https://github.com/carlok/sunslide"
 },
-"rank": 473
+"rank": 474
 },
 {
 "repo": "swallow-the-world",
@@ -14010,7 +14039,7 @@
 "social": "https://opengraph.githubassets.com/c0da9000fe1477b052539f7fbbfa94ff070105b9e8bb750d3fccf818ad817c5f/sigco3111/swallow-the-world",
 "social_custom": false,
 "score": 0.416,
-"rank": 474
+"rank": 475
 },
 {
 "repo": "synthwave-terrain",
@@ -14039,7 +14068,7 @@
 "social": "https://opengraph.githubassets.com/61bc8a1a47142bef12de0f384c22d74261745d47cec90609b18887002f730f3a/sigco3111/synthwave-terrain",
 "social_custom": false,
 "score": 0.416,
-"rank": 475
+"rank": 476
 },
 {
 "repo": "sys8-board",
@@ -14068,7 +14097,7 @@
 "social": "https://opengraph.githubassets.com/a807154407779b5bdd842556ea391ee91c3b9849b754e37d42ae588cd5e6d0d1/sigco3111/sys8-board",
 "social_custom": false,
 "score": 0.416,
-"rank": 476
+"rank": 477
 },
 {
 "repo": "thanes-quest-ko",
@@ -14097,7 +14126,7 @@
 "social": "https://opengraph.githubassets.com/ebca0ef51fa746e51a6f1493f1ca30b14c06325782e57f1630509b3a6ae4d121/sigco3111/thanes-quest-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 477
+"rank": 478
 },
 {
 "repo": "the-lost-storm-ko",
@@ -14126,7 +14155,7 @@
 "social": "https://opengraph.githubassets.com/98acb7858b2c3c779c5770167439f888409871db5d51f4ca77934d6929bdf8dd/sigco3111/the-lost-storm-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 478
+"rank": 479
 },
 {
 "repo": "threejs-particle-fluids",
@@ -14159,7 +14188,7 @@
 "source": "dgreenheck/threejs-particle-fluids",
 "url": "https://github.com/dgreenheck/threejs-particle-fluids"
 },
-"rank": 479
+"rank": 480
 },
 {
 "repo": "tilt-labyrinth-ko",
@@ -14188,7 +14217,7 @@
 "social": "https://opengraph.githubassets.com/68ec0d6f8b8069c89c81634219a7fda0a0e782f038f37709da993568d18a7daf/sigco3111/tilt-labyrinth-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 480
+"rank": 481
 },
 {
 "repo": "timberfall-ko",
@@ -14217,7 +14246,7 @@
 "social": "https://opengraph.githubassets.com/810661d25f35749789f6d36f76883d0c6bb64512281f67aadf668a90407a3d5f/sigco3111/timberfall-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 481
+"rank": 482
 },
 {
 "repo": "tiny-planet-ko",
@@ -14250,7 +14279,7 @@
 "source": "StarKnightt/tiny-planet",
 "url": "https://github.com/StarKnightt/tiny-planet"
 },
-"rank": 482
+"rank": 483
 },
 {
 "repo": "tria-prima-ko",
@@ -14279,7 +14308,7 @@
 "social": "https://opengraph.githubassets.com/a939d98e02a53fd8f2af9f980ab3287b8c50c8b3d9180d5598cb820ac43eb25b/sigco3111/tria-prima-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 483
+"rank": 484
 },
 {
 "repo": "ubuntu-board",
@@ -14308,7 +14337,7 @@
 "social": "https://opengraph.githubassets.com/a807154407779b5bdd842556ea391ee91c3b9849b754e37d42ae588cd5e6d0d1/sigco3111/ubuntu-board",
 "social_custom": false,
 "score": 0.416,
-"rank": 484
+"rank": 485
 },
 {
 "repo": "vibe-coding-ui-glossary",
@@ -14337,7 +14366,7 @@
 "social": "https://opengraph.githubassets.com/c9a278d68830f01811da812d8b17cefdf45a8cbc92858c49c8c2ce329a143aa3/sigco3111/vibe-coding-ui-glossary",
 "social_custom": false,
 "score": 0.416,
-"rank": 485
+"rank": 486
 },
 {
 "repo": "vooy-benchmarks",
@@ -14366,7 +14395,7 @@
 "social": "https://opengraph.githubassets.com/c6223a515435280c812ae8244e260dc497af6aecb2161e59700d5ddb2adb6d28/sigco3111/vooy-benchmarks",
 "social_custom": false,
 "score": 0.416,
-"rank": 486
+"rank": 487
 },
 {
 "repo": "voronoi-glass-fracture",
@@ -14395,7 +14424,7 @@
 "social": "https://opengraph.githubassets.com/6642f991cb74bc7f2a8da0b68b1648977e4e55050796a60e3a000bc55f2825e3/sigco3111/voronoi-glass-fracture",
 "social_custom": false,
 "score": 0.416,
-"rank": 487
+"rank": 488
 },
 {
 "repo": "voxel-musou",
@@ -14428,7 +14457,7 @@
 "source": "mike007jd/voxel-musou",
 "url": "https://github.com/mike007jd/voxel-musou"
 },
-"rank": 488
+"rank": 489
 },
 {
 "repo": "watercolour-ko",
@@ -14457,7 +14486,7 @@
 "social": "https://opengraph.githubassets.com/084b0b46b44d3c24316000301b577290cee77c706d036e5775dda75d57994099/sigco3111/watercolour-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 489
+"rank": 490
 },
 {
 "repo": "wigglewild-ko",
@@ -14486,7 +14515,7 @@
 "social": "https://opengraph.githubassets.com/e575726fe20a59b3301fe06bc5df713a897c9e951622424ddb731f0fe5c9fb64/sigco3111/wigglewild-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 490
+"rank": 491
 },
 {
 "repo": "wild-fields-1648-ko",
@@ -14515,7 +14544,7 @@
 "social": "https://opengraph.githubassets.com/51f1e6e9519bccea056e685b6f5a77eed1b49b652e539f3ea74d151f993d7eff/sigco3111/wild-fields-1648-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 491
+"rank": 492
 },
 {
 "repo": "wildlife-odyssey-3d-ko",
@@ -14544,7 +14573,7 @@
 "social": "https://opengraph.githubassets.com/0f259db503f86855afc1478d6940ab5c4d88ad986aefaa93ae8cfd96a6a951f6/sigco3111/wildlife-odyssey-3d-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 492
+"rank": 493
 },
 {
 "repo": "win11-board",
@@ -14573,7 +14602,7 @@
 "social": "https://opengraph.githubassets.com/406f6d2c1191bed5a7bd78f309bd17026ef905171e55085f642bce720e0bbe75/sigco3111/win11-board",
 "social_custom": false,
 "score": 0.416,
-"rank": 493
+"rank": 494
 },
 {
 "repo": "win32-console-shooter",
@@ -14602,7 +14631,7 @@
 "social": "https://opengraph.githubassets.com/a3b6cf94cabadf682e2a58ecaf9f004099bc9f771bc5d008778d913f6f8613ba/sigco3111/win32-console-shooter",
 "social_custom": false,
 "score": 0.416,
-"rank": 494
+"rank": 495
 },
 {
 "repo": "winxp-board",
@@ -14631,7 +14660,7 @@
 "social": "https://opengraph.githubassets.com/8d830eae12b9ab662abfbde3c674d3f982944f6585a3f5ba8391454a112359f1/sigco3111/winxp-board",
 "social_custom": false,
 "score": 0.416,
-"rank": 495
+"rank": 496
 },
 {
 "repo": "wipic-draw3",
@@ -14660,7 +14689,7 @@
 "social": "https://opengraph.githubassets.com/8a3dcebf9698a92d9cbabe5ef7f8a76d618862d56c0d848737c70b3d56741742/sigco3111/wipic-draw3",
 "social_custom": false,
 "score": 0.416,
-"rank": 496
+"rank": 497
 },
 {
 "repo": "wordle",
@@ -14689,7 +14718,7 @@
 "social": "https://opengraph.githubassets.com/4feea49dcce6a06ca6bcbab2ba1b40b38ea17781c4a88379c3d2bf924946a6e5/sigco3111/wordle",
 "social_custom": false,
 "score": 0.416,
-"rank": 497
+"rank": 498
 },
 {
 "repo": "worm-rider-ko",
@@ -14718,7 +14747,7 @@
 "social": "https://opengraph.githubassets.com/10635a499ad9c1de81059c69b6977f7480b3b6fa848787d0dbfc62a8f77434d7/sigco3111/worm-rider-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 498
+"rank": 499
 },
 {
 "repo": "xmrig-dashboard",
@@ -14747,7 +14776,7 @@
 "social": "https://opengraph.githubassets.com/9e9da28aec57a760cbdbf37d7f47e0b07e68c887a6a9dcae1442bdbfce063ff2/sigco3111/xmrig-dashboard",
 "social_custom": false,
 "score": 0.416,
-"rank": 499
+"rank": 500
 },
 {
 "repo": "yarn-planet-offline",
@@ -14776,7 +14805,7 @@
 "social": "https://opengraph.githubassets.com/afec17948f623afd0583415e097de5a74fb316788a078105064524ca08f55eca/sigco3111/yarn-planet-offline",
 "social_custom": false,
 "score": 0.416,
-"rank": 500
+"rank": 501
 },
 {
 "repo": "yt-download",
@@ -14805,7 +14834,7 @@
 "social": "https://opengraph.githubassets.com/6105f8528b092c1ee6558889641962a5cd131a27c588ac658ef1c7e9f4398da7/sigco3111/yt-download",
 "social_custom": false,
 "score": 0.416,
-"rank": 501
+"rank": 502
 },
 {
 "repo": "zombies-ko",
@@ -14834,7 +14863,65 @@
 "social": "https://opengraph.githubassets.com/0db93138df19bf5a3919d5a31e2497ee4a3a49b4be98c4a854f89356f2c9a232/sigco3111/zombies-ko",
 "social_custom": false,
 "score": 0.416,
-"rank": 502
+"rank": 503
+},
+{
+"repo": "43gg-ko",
+"desc": "🔀🍴 [한글화/포크] (2D) 설치 없이 바로 하는 웹 게임 15종 로비 43gg 한글화 (원작 JerryLiu369/43gg, MIT)",
+"lang": "TypeScript",
+"topics": [],
+"url": "https://github.com/sigco3111/43gg-ko",
+"home": "https://sigco3111.github.io/43gg-ko/",
+"stars": 0,
+"forks": 0,
+"fork": false,
+"views": 0,
+"visitors": 0,
+"clones": 0,
+"size": 13101,
+"open_issues": 0,
+"license": "MIT",
+"archived": false,
+"default_branch": "main",
+"release_tag": "",
+"release_date": "",
+"created": "2026-12-04",
+"pushed": "2026-12-04",
+"tracked": false,
+"first_seen": "",
+"social": "https://opengraph.githubassets.com/f9964b07325943291643d38c53bab6ed1d33e73bfee266b7fc4d1748f78c0778/sigco3111/43gg-ko",
+"social_custom": false,
+"score": 0.0,
+"rank": 504
+},
+{
+"repo": "aetheria-alchemist",
+"desc": "🟢 [원작] (3D) Crystal Outpost 오마주: 하늘섬에서 마나 수정을 캐고 팔아 다리를 놓고 비행선을 띄우는 3D 채굴·판매 게임",
+"lang": "JavaScript",
+"topics": [],
+"url": "https://github.com/sigco3111/aetheria-alchemist",
+"home": "https://sigco3111.github.io/aetheria-alchemist/",
+"stars": 0,
+"forks": 0,
+"fork": false,
+"views": 0,
+"visitors": 0,
+"clones": 0,
+"size": 12966,
+"open_issues": 0,
+"license": "MIT",
+"archived": false,
+"default_branch": "main",
+"release_tag": "",
+"release_date": "",
+"created": "2026-12-04",
+"pushed": "2026-12-04",
+"tracked": false,
+"first_seen": "",
+"social": "https://opengraph.githubassets.com/a29d2acfa894500e73c6809a72722ea75d24bbb1b3409c30765127fce8a37143/sigco3111/aetheria-alchemist",
+"social_custom": false,
+"score": 0.0,
+"rank": 505
 },
 {
 "repo": "assets-3d-lowpoly-2",
@@ -14849,7 +14936,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 702596,
+"size": 770401,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -14857,13 +14944,13 @@
 "release_tag": "pack-blue-hour-1920s-characters",
 "release_date": "2026-11-29",
 "created": "2026-11-13",
-"pushed": "2026-12-03",
+"pushed": "2026-12-04",
 "tracked": false,
 "first_seen": "",
 "social": "https://opengraph.githubassets.com/00ccab6a1bc71049d544efc0526706b7f1d7e74a7ad414f216e6e07193bc3804/sigco3111/assets-3d-lowpoly-2",
 "social_custom": false,
 "score": 0.0,
-"rank": 503
+"rank": 506
 },
 {
 "repo": "assets-3d-lowpoly-3",
@@ -14892,7 +14979,7 @@
 "social": "https://opengraph.githubassets.com/4a668e1a791932014e04be445b04ced2ebf8209a1cc54e9ddf53cdd80924d81c/sigco3111/assets-3d-lowpoly-3",
 "social_custom": false,
 "score": 0.0,
-"rank": 504
+"rank": 507
 },
 {
 "repo": "assets-3d-polyfork",
@@ -14907,7 +14994,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 14501,
+"size": 15382,
 "open_issues": 0,
 "license": "CC-BY-4.0",
 "archived": false,
@@ -14915,18 +15002,18 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-11-20",
-"pushed": "2026-12-03",
+"pushed": "2026-12-05",
 "tracked": false,
 "first_seen": "",
 "social": "https://opengraph.githubassets.com/cf832e11d0dbd80b4ba491d2fc7beb69a34b9ea9adc23f65d6e8b508dc1ef948/sigco3111/assets-3d-polyfork",
 "social_custom": false,
 "score": 0.0,
-"rank": 505
+"rank": 508
 },
 {
 "repo": "assets-code",
 "desc": "🟢 [원작] (에셋) 재사용 코드 모듈 수집 저장소 (렌더링·이펙트·합성음향 등 게임 코드 라이브러리, 출처·라이선스 포함)",
-"lang": "Other",
+"lang": "Python",
 "topics": [],
 "url": "https://github.com/sigco3111/assets-code",
 "home": "",
@@ -14936,7 +15023,7 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 32011,
+"size": 41239,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -14944,13 +15031,42 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-11-20",
-"pushed": "2026-12-02",
+"pushed": "2026-12-04",
 "tracked": false,
 "first_seen": "",
-"social": "https://opengraph.githubassets.com/85458f122ddfea4d10a777c961638c18d81817d1ddb319c589aea53413db7dbb/sigco3111/assets-code",
+"social": "https://opengraph.githubassets.com/84fd1f2fb38e6683814429f5d2d86085f34299e600c19c18857f3098ae577d34/sigco3111/assets-code",
 "social_custom": false,
 "score": 0.0,
-"rank": 506
+"rank": 509
+},
+{
+"repo": "clockwork-pinball",
+"desc": "태엽 마도 핀볼: 스팀펑크 마법 세계관의 3D 연출 핀볼 로그라이크. 모바일 터치 조준, 유물/오브, 3개 지역 6명의 적 (플레이 가능 빌드)",
+"lang": "JavaScript",
+"topics": [],
+"url": "https://github.com/sigco3111/clockwork-pinball",
+"home": "https://sigco3111.github.io/clockwork-pinball/",
+"stars": 0,
+"forks": 0,
+"fork": false,
+"views": 0,
+"visitors": 0,
+"clones": 0,
+"size": 209,
+"open_issues": 0,
+"license": "",
+"archived": false,
+"default_branch": "main",
+"release_tag": "",
+"release_date": "",
+"created": "2026-12-04",
+"pushed": "2026-12-05",
+"tracked": false,
+"first_seen": "",
+"social": "https://opengraph.githubassets.com/14413ef5b754082b7ed683ccd0225189a91accacc1189c5a4d33dba59addf202/sigco3111/clockwork-pinball",
+"social_custom": false,
+"score": 0.0,
+"rank": 510
 },
 {
 "repo": "dead-precinct-ko",
@@ -14979,22 +15095,22 @@
 "social": "https://opengraph.githubassets.com/83dd3c3069188cf1e8cc97ff6c6573a84fd3ea09af145717c0f61e99b570bebf/sigco3111/dead-precinct-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 507
+"rank": 511
 },
 {
-"repo": "ember-spirit",
-"desc": "",
+"repo": "garden-planet",
+"desc": "🟢 [원작] (3D) Mizzle 오마주: 메마른 작은 행성에 물을 뿌리고 식물을 심어 12개 지역의 생태계를 되살리는 로우폴리 3D 힐링 게임. 엔딩 후에도 꽃·반딧불이·오로라가 점차 늘어나는 힐링 모드.",
 "lang": "JavaScript",
 "topics": [],
-"url": "https://github.com/sigco3111/ember-spirit",
-"home": "https://sigco3111.github.io/ember-spirit/",
+"url": "https://github.com/sigco3111/garden-planet",
+"home": "https://sigco3111.github.io/garden-planet/",
 "stars": 0,
 "forks": 0,
 "fork": false,
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 9116,
+"size": 17418,
 "open_issues": 0,
 "license": "",
 "archived": false,
@@ -15002,13 +15118,42 @@
 "release_tag": "",
 "release_date": "",
 "created": "2026-12-03",
-"pushed": "2026-12-03",
+"pushed": "2026-12-04",
 "tracked": false,
 "first_seen": "",
-"social": "https://opengraph.githubassets.com/93a66d351ac7b1f1ef7256b52f30410509500351d100d5dee991886a54464859/sigco3111/ember-spirit",
+"social": "https://opengraph.githubassets.com/5ab69aba2e3ec35832ec89ae2e042016ecef8b0270407a610a1d3cefe9698f0d/sigco3111/garden-planet",
 "social_custom": false,
 "score": 0.0,
-"rank": 508
+"rank": 512
+},
+{
+"repo": "guildmaster-agency",
+"desc": "길드마스터: 에이전시 - 용병 길드를 맡기고 지켜보는 도트 경영 RPG",
+"lang": "JavaScript",
+"topics": [],
+"url": "https://github.com/sigco3111/guildmaster-agency",
+"home": "https://sigco3111.github.io/guildmaster-agency/",
+"stars": 0,
+"forks": 0,
+"fork": false,
+"views": 0,
+"visitors": 0,
+"clones": 0,
+"size": 1359,
+"open_issues": 0,
+"license": "MIT",
+"archived": false,
+"default_branch": "main",
+"release_tag": "",
+"release_date": "",
+"created": "2026-12-04",
+"pushed": "2026-12-04",
+"tracked": false,
+"first_seen": "",
+"social": "https://opengraph.githubassets.com/96100bee38c5a7a412cd7b13dc9647cc9c341bb2aff2b4a5fdd0a86cb9656b55/sigco3111/guildmaster-agency",
+"social_custom": false,
+"score": 0.0,
+"rank": 513
 },
 {
 "repo": "harrowfield-ko",
@@ -15037,11 +15182,44 @@
 "social": "https://opengraph.githubassets.com/782eca7c52ff40e1867bafbfa7f28b668a2fd17dde015a2215d6466e45145011/sigco3111/harrowfield-ko",
 "social_custom": false,
 "score": 0.0,
-"rank": 509
+"rank": 514
+},
+{
+"repo": "haruko-waits",
+"desc": "🔀🍴 [한글화/포크] (3D) 브라우저 1인칭 3D 심리 애니메이션 어드벤처 한국어판 (원본 deqwreew-oss/haruko-waits, 라이선스 없음/모든 권리 보유, 모델 Kley 권리 표기 유지, 요청 시 즉시 내림)",
+"lang": "Python",
+"topics": [],
+"url": "https://github.com/sigco3111/haruko-waits",
+"home": "https://sigco3111.github.io/haruko-waits/",
+"stars": 0,
+"forks": 0,
+"fork": true,
+"views": 0,
+"visitors": 0,
+"clones": 0,
+"size": 134752,
+"open_issues": 0,
+"license": "",
+"archived": false,
+"default_branch": "main",
+"release_tag": "",
+"release_date": "",
+"created": "2026-12-04",
+"pushed": "2026-12-04",
+"tracked": false,
+"first_seen": "",
+"social": "",
+"social_custom": false,
+"score": 0.0,
+"lineage": {
+"source": "deqwreew-oss/haruko-waits",
+"url": "https://github.com/deqwreew-oss/haruko-waits"
+},
+"rank": 515
 },
 {
 "repo": "od-defense",
-"desc": "오드 디펜스: 파편 전쟁 — 디펜스 오브 포춘2 오마주 공성 디펜스 + 영토전쟁 브라우저 게임",
+"desc": "🟢 [원작] (3D) 컨퀘스트 오브 오드: 41개 성을 점령해 대륙을 통일하는 전략 디펜스. 3D 복셀 자동 전투, 배틀 매크로",
 "lang": "JavaScript",
 "topics": [],
 "url": "https://github.com/sigco3111/od-defense",
@@ -15052,21 +15230,21 @@
 "views": 0,
 "visitors": 0,
 "clones": 0,
-"size": 5574,
+"size": 8287,
 "open_issues": 0,
-"license": "",
+"license": "MIT",
 "archived": false,
 "default_branch": "main",
 "release_tag": "",
 "release_date": "",
 "created": "2026-12-03",
-"pushed": "2026-12-03",
+"pushed": "2026-12-04",
 "tracked": false,
 "first_seen": "",
-"social": "https://opengraph.githubassets.com/0157ce5f88868549f87081fe378982cd6404227bd3823d7eda89b4eb21cd0985/sigco3111/od-defense",
+"social": "https://opengraph.githubassets.com/64473b5998ac7a66fb7a31c1e3d7824acd338300295bd4edcc9ceb788029d2f4/sigco3111/od-defense",
 "social_custom": false,
 "score": 0.0,
-"rank": 510
+"rank": 516
 },
 {
 "repo": "od-lore-diorama",
@@ -15095,7 +15273,7 @@
 "social": "https://opengraph.githubassets.com/b5a2b0f1f568e091123eb309dce7e234d9c26b97a08cd5c760cebfe8c3a1f172/sigco3111/od-lore-diorama",
 "social_custom": false,
 "score": 0.0,
-"rank": 511
+"rank": 517
 },
 {
 "repo": "wws2-world-war",
@@ -15124,6 +15302,6 @@
 "social": "https://opengraph.githubassets.com/194e0bcde0d0e4324bfd3dd15eb40a9f8289886a30664b2e25bc10b998cfefc6/sigco3111/wws2-world-war",
 "social_custom": false,
 "score": 0.0,
-"rank": 512
+"rank": 518
 }
 ]
