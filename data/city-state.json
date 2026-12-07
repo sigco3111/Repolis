@@ -1,14 +1,14 @@
 {
   "era": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-07",
     "basis": "Oldest creation date among the public repositories included in repos.json.",
-    "city_age_days": 569,
+    "city_age_days": 571,
     "city_age_years": 1.56,
     "city_year": 2,
     "founded_on": "2025-05-15",
     "oldest_repository": "ios_hyperclovax"
   },
-  "last_sap_flow": "2026-12-05T00:00:00Z",
+  "last_sap_flow": "2026-12-07T00:00:00Z",
   "roots": [],
   "sap_ledger": {
     "entries": [
@@ -786,6 +786,37 @@
           "repositories_without_value": 0,
           "total": 28
         }
+      },
+      {
+        "forks": {
+          "repositories_with_value": 526,
+          "repositories_without_value": 0,
+          "total": 859
+        },
+        "reference_date": "2026-12-07",
+        "repositories": {
+          "archived": 0,
+          "latest_push_with_date": 526,
+          "latest_push_without_date": 0,
+          "public": 526,
+          "recent_active_30d": 169
+        },
+        "season": {
+          "fallback_used": false,
+          "value": "spring"
+        },
+        "silence": {
+          "at_least_365_days": 3,
+          "at_least_730_days": 0,
+          "unarchived": 526,
+          "with_push_date": 526,
+          "without_push_date": 0
+        },
+        "stars": {
+          "repositories_with_value": 526,
+          "repositories_without_value": 0,
+          "total": 28
+        }
       }
     ],
     "gap_policy": "actual_entries_only",
@@ -812,25 +843,25 @@
       "used": false
     },
     "inputs": {
-      "active_repository_share": 0.3159922928709056,
+      "active_repository_share": 0.32129277566539927,
       "activity_signal": "latest_push_per_repository",
-      "historical_average": 58.333,
+      "historical_average": 58.667,
       "historical_bucket_counts": [
-        47,
-        20,
-        245,
-        22,
+        49,
+        17,
+        248,
+        21,
         15,
-        1
+        2
       ],
       "historical_bucket_days": 30,
-      "recent_active_repositories": 164,
-      "recent_to_historical_ratio": 2.811,
+      "recent_active_repositories": 169,
+      "recent_to_historical_ratio": 2.881,
       "recent_window_days": 30,
-      "reference_date": "2026-12-05",
-      "repositories_with_push_date": 519
+      "reference_date": "2026-12-07",
+      "repositories_with_push_date": 526
     },
-    "reason": "Recent latest-push count is 2.81x the average of the prior 6 30-day buckets.",
+    "reason": "Recent latest-push count is 2.88x the average of the prior 6 30-day buckets.",
     "value": "spring"
   },
   "silence": {
@@ -839,15 +870,15 @@
       "at_least_365_days": 3,
       "at_least_730_days": 0,
       "longest": {
-        "elapsed_days": 569,
+        "elapsed_days": 571,
         "last_public_push": "2025-05-15",
         "repo": "ios_hyperclovax"
       }
     },
-    "reference_date": "2026-12-05",
+    "reference_date": "2026-12-07",
     "repositories": {
-      "total": 519,
-      "with_push_date": 519,
+      "total": 526,
+      "with_push_date": 526,
       "without_push_date": 0
     },
     "schema": "repolis.silence-ledger",
@@ -859,7 +890,7 @@
     "version": 1
   },
   "stats": {
-    "active_repository_count": 519,
+    "active_repository_count": 526,
     "archived_repository_count": 0,
     "commit_history": {
       "available": false,
@@ -869,11 +900,11 @@
     "language_distribution": [
       {
         "language": "TypeScript",
-        "repositories": 183
+        "repositories": 185
       },
       {
         "language": "JavaScript",
-        "repositories": 159
+        "repositories": 163
       },
       {
         "language": "HTML",
@@ -885,7 +916,7 @@
       },
       {
         "language": "Other",
-        "repositories": 18
+        "repositories": 19
       },
       {
         "language": "C++",
@@ -933,12 +964,12 @@
       }
     ],
     "latest_push_signal": {
-      "recent_30d_repositories": 164,
-      "repositories_with_push_date": 519
+      "recent_30d_repositories": 169,
+      "repositories_with_push_date": 526
     },
     "public_repository_stars": 28,
-    "repository_count": 519,
-    "total_forks": 856,
+    "repository_count": 526,
+    "total_forks": 859,
     "total_stars": 28
   },
   "version": 1
